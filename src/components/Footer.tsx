@@ -11,6 +11,18 @@ export function Footer() {
         <p className="text-xs text-[#85837C] dark:text-[#9E9C94] font-serif-sc tracking-widest">
           古法起爻 · 自主反思 · 本地留存
         </p>
+        <p className="pt-4 text-[11px] text-[#A8A59D] dark:text-[#6B6963] font-serif-sc tracking-wider">
+          本站由
+          <a
+            href="https://www.maoziyun.com"
+            target="_blank"
+            rel="noopener"
+            className="mx-1 underline underline-offset-4 decoration-[#D8D4CB] dark:decoration-[#33322E] hover:text-[#1C1C1A] dark:hover:text-[#EBE8E0] hover:decoration-[#9A3F35] dark:hover:decoration-[#D45B4F] transition-colors"
+          >
+            帽子云
+          </a>
+          提供加速和托管服务
+        </p>
       </div>
     </footer>
   );
